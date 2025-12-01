@@ -1,0 +1,87 @@
+.contato{
+    margin-left: 5%;
+    margin-top: 5%;
+}
+
+.pesquisa{
+    border: 0.5px solid rgba(50, 51, 121, 0.801);
+    border-radius: 20px;
+    text-align: center;
+    padding: 3%;
+    width: 90%;
+    margin: 4% 0 7%;
+}
+
+.contato_texto{
+font-weight: 300;
+font-family: "poppins" , sans-serif;
+font-size: 16px;
+background: linear-gradient(97.54deg, #002F52 35.49%, #326589 165.37%);
+-webkit-background-clip: text ;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+
+.contato_titulo{
+    font-family: "poppins" , sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    background: linear-gradient(97.54deg, #002F52 35.49%, #326589 165.37%);
+    -webkit-background-clip: text ;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    padding-bottom: 0.5em;
+}
+
+.pesquisa::placeholder{
+    background: url(Vector.svg);
+    background-repeat: no-repeat;
+    background-position: 1em;
+    font-family: "poppins" , sans-serif;
+    font-size: 16px;
+   padding-right: 4em;
+   color: rgba(50, 51, 121, 0.801);
+}
+ 
+
+@media screen and (min-width:1024px){
+    .contato{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .contato_textos{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contato_titulo{
+        font-size: 24px;
+        width: 60%;
+    }
+
+    .contato_texto{
+        width: 70%;
+    }
+
+    .pesquisa{
+        padding: 1em;
+        width: 35%;
+    }
+}
+
+
+@media screen and (min-width:1728px){
+ 
+    .contato_titulo{
+        width: 100%;
+    }
+    .contato_texto{
+width: 80%;
+}
+.pesquisa{
+  margin-top: 7%;
+    width: 20%;
+    margin-right: 5%;
+}
+}
